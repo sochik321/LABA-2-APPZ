@@ -1,0 +1,15 @@
+D:\Desktop\LAB2 АППЗ\bin\Debug\net6.0\UniversitySimulation.exe
+D:\Desktop\LAB2 АППЗ\bin\Debug\net6.0\UniversitySimulation.deps.json
+D:\Desktop\LAB2 АППЗ\bin\Debug\net6.0\UniversitySimulation.runtimeconfig.json
+D:\Desktop\LAB2 АППЗ\bin\Debug\net6.0\UniversitySimulation.dll
+D:\Desktop\LAB2 АППЗ\bin\Debug\net6.0\UniversitySimulation.pdb
+D:\Desktop\LAB2 АППЗ\obj\Debug\net6.0\UniversitySimulation.csproj.AssemblyReference.cache
+D:\Desktop\LAB2 АППЗ\obj\Debug\net6.0\UniversitySimulation.GeneratedMSBuildEditorConfig.editorconfig
+D:\Desktop\LAB2 АППЗ\obj\Debug\net6.0\UniversitySimulation.AssemblyInfoInputs.cache
+D:\Desktop\LAB2 АППЗ\obj\Debug\net6.0\UniversitySimulation.AssemblyInfo.cs
+D:\Desktop\LAB2 АППЗ\obj\Debug\net6.0\UniversitySimulation.csproj.CoreCompileInputs.cache
+D:\Desktop\LAB2 АППЗ\obj\Debug\net6.0\UniversitySimulation.dll
+D:\Desktop\LAB2 АППЗ\obj\Debug\net6.0\refint\UniversitySimulation.dll
+D:\Desktop\LAB2 АППЗ\obj\Debug\net6.0\UniversitySimulation.pdb
+D:\Desktop\LAB2 АППЗ\obj\Debug\net6.0\UniversitySimulation.genruntimeconfig.cache
+D:\Desktop\LAB2 АППЗ\obj\Debug\net6.0\ref\UniversitySimulation.dll
